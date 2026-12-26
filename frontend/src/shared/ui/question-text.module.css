@@ -1,0 +1,8 @@
+.formatted :is(b, strong, mark) {
+  background-color: var(--question-highlight);
+  color: var(--question-highlight-fg);
+  padding-inline: 0.12em;
+  border-radius: 0.15em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}

@@ -27,6 +27,8 @@
   --fg: #101828;
   --muted: #4e5867;
   --subtle: #6e7787;
+  --question-highlight: #ffe49b;
+  --question-highlight-fg: #392b0c;
 
   /* Brand — actions, selection, progress, focus. */
   --primary: #4f46e5;
@@ -87,6 +89,8 @@
   --fg: #e9edf3;
   --muted: #9aa5b4;
   --subtle: #6e7a8a;
+  --question-highlight: #56421c;
+  --question-highlight-fg: #ffe397;
 
   /* Saturated brand colours vibrate on dark backgrounds — these are the lighter,
      desaturated steps, which is also why the button text flips to near-black. */
