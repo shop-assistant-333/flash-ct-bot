@@ -1,6 +1,7 @@
 import { Check, X } from 'lucide-react'
 
 import type { AnswerVerdict } from '@/shared/ui/question-view'
+import { QuestionText } from '@/shared/ui/question-text'
 
 interface AnswerFeedbackProps {
   verdict: AnswerVerdict
@@ -29,7 +30,11 @@ export function AnswerFeedback({ verdict }: AnswerFeedbackProps) {
       {!verdict.correct && verdict.correctAnswer ? (
         <p className="text-sm text-muted">Правильный ответ: {verdict.correctAnswer}</p>
       ) : null}
-      {verdict.explanation ? <p className="text-sm text-muted">{verdict.explanation}</p> : null}
+      {verdict.explanation ? (
+        <p className="text-sm text-muted">
+          <QuestionText text={verdict.explanation} />
+        </p>
+      ) : null}
     </div>
   )
 }

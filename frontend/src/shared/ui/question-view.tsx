@@ -1,4 +1,5 @@
 import type { QuestionDto } from '@/shared/api'
+import { QuestionText } from '@/shared/ui/question-text'
 import { AnswerOption, type OptionVisualState } from '@/shared/ui/answer-option'
 
 /**
@@ -47,7 +48,9 @@ export function QuestionView({
 
   return (
     <div className="flex flex-col gap-4">
-      <p className="text-lg break-words text-fg">{question.title}</p>
+      <p className="text-lg break-words text-fg">
+        <QuestionText text={question.title} />
+      </p>
 
       {question.type === 'INPUT' ? (
         <input
